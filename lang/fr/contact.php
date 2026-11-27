@@ -1,0 +1,43 @@
+<?php
+
+return [
+    'title' => 'Contact',
+    'description' => 'Talk to the Nexora team about pricing, demos or support.',
+    'eyebrow' => 'Contact',
+    'headline' => 'Talk to a person',
+    'subheadline' => 'Sales, support or something else entirely — this reaches a human, usually within a working day.',
+
+    'form_title' => 'Send us a message',
+    'field_name' => 'Your name',
+    'field_email' => 'Email address',
+    'field_work_email' => 'Work email',
+    'field_phone' => 'Phone (optional)',
+    'field_company' => 'Company',
+    'field_country' => 'Country',
+    'field_subject' => 'Subject',
+    'field_interest' => 'What is this about?',
+    'field_message' => 'Message',
+    'field_size' => 'Company size',
+    'message_hint' => 'The more context you give, the more useful our first reply will be.',
+    'select_country' => 'Select a country',
+    'select_interest' => 'Select a topic',
+    'select_size' => 'Select a size',
+    'leave_blank' => 'Leave this field blank',
+    'submit' => 'Send message',
+    'response_time' => 'We reply to everything, usually within one working day.',
+
+    'interest_demo' => 'A demo',
+    'interest_pricing' => 'Pricing',
+    'interest_partnership' => 'Partnership',
+    'interest_support' => 'Support',
+    'interest_press' => 'Press',
+    'interest_other' => 'Something else',
+
+    'direct_title' => 'Reach us directly',
+    'sales' => 'Sales',
+    'support' => 'Support',
+    'phone' => 'Phone',
+    'offices_title' => 'Offices',
+    'demo_title' => 'Book a demo',
+    'demo_submit' => 'Request a demo',
+];

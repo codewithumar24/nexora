@@ -1,0 +1,13 @@
+/*
+ | Vite entry point.
+ |
+ | The design system lives in public/assets/css/nexora.css and is loaded
+ | directly by the layouts, so it works with or without a build step. This
+ | file exists for Tailwind utilities you may want on top of it.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import '../../public/assets/css/nexora.css';

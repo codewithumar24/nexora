@@ -1,0 +1,50 @@
+# ---- Dependencies -------------------------------------------------------
+/vendor
+/node_modules
+
+# ---- Environment & secrets ----------------------------------------------
+# Never commit real credentials. .env.example is the template that ships.
+.env
+.env.*
+!.env.example
+auth.json
+/storage/*.key
+*.pem
+
+# ---- Build output -------------------------------------------------------
+/public/build
+/public/hot
+/public/storage
+/storage/pail
+mix-manifest.json
+
+# ---- Caches, logs & runtime files ---------------------------------------
+# (storage/ and bootstrap/cache/ also carry their own .gitignore files)
+*.log
+.phpunit.result.cache
+.phpunit.cache
+/coverage
+.php-cs-fixer.cache
+.phpactor.json
+
+# ---- Local development tooling ------------------------------------------
+Homestead.json
+Homestead.yaml
+docker-compose.override.yml
+.claude/settings.local.json
+
+# ---- Editors & OS -------------------------------------------------------
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Archives & local databases -----------------------------------------
+*.zip
+*.sqlite
+*.sqlite-journal

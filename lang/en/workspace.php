@@ -1,0 +1,37 @@
+<?php
+
+return [
+    'headline' => 'Workspace',
+    'subheadline' => 'Company details, team and billing information.',
+    'details' => 'Workspace details',
+    'name' => 'Workspace name',
+    'logo' => 'Logo',
+    'website' => 'Website',
+    'industry' => 'Industry',
+    'billing_details' => 'Billing details',
+    'billing_email' => 'Billing email',
+    'billing_address' => 'Billing address',
+    'vat_number' => 'VAT / tax number',
+    'vat_hint' => 'Shown on every invoice we issue you.',
+
+    'members' => 'Team',
+    'owner' => 'Owner',
+    'role' => 'Role',
+    'role_hint' => 'What they can see and change in this workspace.',
+    'invite' => 'Invite someone',
+    'invite_title' => 'Invite a colleague',
+    'invite_message' => 'Add a note (optional)',
+    'invite_message_placeholder' => 'Joining to help with the quarterly numbers.',
+    'send_invite' => 'Send invitation',
+    'pending_invites' => 'Pending invitations',
+    'invited_by' => 'Invited by :name',
+    'revoke' => 'Revoke',
+    'remove_confirm' => 'Remove this person from the workspace?',
+
+    'create_title' => 'Create a workspace',
+    'create_headline' => 'Create your workspace',
+    'create_body' => 'A workspace holds your data sources, metrics and billing. Most people only ever need one.',
+    'name_placeholder' => 'Your company name',
+    'create_button' => 'Create workspace',
+    'created' => ':name is ready. Connect a data source next.',
+];

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17324F" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#17324F" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#17324F" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#E9EDF2"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <path d="M60,448 L78,442 L96,434 L114,425 L132,413 L150,416 L168,411 L186,402 L204,397 L222,395 L240,394 L258,389 L276,385 L294,379 L312,371 L330,376 L348,374 L366,371 L384,377 L402,371 L420,379 L438,372 L456,367 L474,370 L492,372 L510,373 L528,372 L546,368 L564,370 L582,365 L600,367 L618,360 L636,354 L654,353 L672,357 L690,358 L708,353 L726,347 L744,344 L762,337 L780,337 L798,326 L816,329 L834,328 L852,318 L870,312 L888,315 L906,310 L924,306 L942,308 L960,304 L978,303 L996,307 L1014,311 L1032,314 L1050,319 L1068,325 L1086,321 L1104,328 L1122,327 L1122,560 L60,560 Z" fill="url(#fade)"/>
+  <path d="M60,448 L78,442 L96,434 L114,425 L132,413 L150,416 L168,411 L186,402 L204,397 L222,395 L240,394 L258,389 L276,385 L294,379 L312,371 L330,376 L348,374 L366,371 L384,377 L402,371 L420,379 L438,372 L456,367 L474,370 L492,372 L510,373 L528,372 L546,368 L564,370 L582,365 L600,367 L618,360 L636,354 L654,353 L672,357 L690,358 L708,353 L726,347 L744,344 L762,337 L780,337 L798,326 L816,329 L834,328 L852,318 L870,312 L888,315 L906,310 L924,306 L942,308 L960,304 L978,303 L996,307 L1014,311 L1032,314 L1050,319 L1068,325 L1086,321 L1104,328 L1122,327" fill="none" stroke="#17324F" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="translate(60,72)">
+    <rect width="52" height="52" rx="11" fill="#17324F"/>
+    <path d="M14 38V14l12 15 12-15v24" fill="none" stroke="#fff"
+          stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="128" y="110" font-family="Helvetica,Arial,sans-serif" font-size="38"
+        font-weight="800" fill="#0E1621" letter-spacing="0.5">NEXORA</text>
+  <text x="60" y="200" font-family="Helvetica,Arial,sans-serif" font-size="58"
+        font-weight="700" fill="#0E1621">Stop reading charts.</text>
+  <text x="60" y="266" font-family="Helvetica,Arial,sans-serif" font-size="58"
+        font-weight="700" fill="#BC3B22">Start reading answers.</text>
+  <text x="60" y="322" font-family="Helvetica,Arial,sans-serif" font-size="24"
+        fill="#55616F">A written brief every morning, from the data you already collect.</text>
+</svg>

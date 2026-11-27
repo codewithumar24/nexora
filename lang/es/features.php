@@ -1,0 +1,60 @@
+<?php
+
+return [
+    'title' => 'Product',
+    'description' => 'What Nexora does with your data, from connection to daily brief.',
+    'eyebrow' => 'The product',
+    'headline' => 'From raw tables to a decision, without the analyst queue',
+    'subheadline' => 'Six things Nexora does. Each one exists because a customer asked for it.',
+
+    'f1_title' => 'Connect your systems in minutes',
+    'f1_body' => 'Read-only credentials, revocable from your settings page. No warehouse, no ETL project, no engineer on standby.',
+    'f1_p1' => 'Native connectors for payments, commerce, CRM, ads and support tools.',
+    'f1_p2' => 'CSV and spreadsheet upload for anything without an API.',
+    'f1_p3' => 'A REST API and personal access tokens for your own systems.',
+
+    'f2_title' => 'Metrics defined once, applied everywhere',
+    'f2_body' => 'Your definition of revenue is the definition every chart, alert and report uses. No more two dashboards disagreeing in a meeting.',
+    'f2_p1' => 'Segment by channel, region, product or plan without rebuilding the query.',
+    'f2_p2' => 'Currency conversion built in, so multinational figures actually add up.',
+    'f2_p3' => 'Every number traces back to the source rows that produced it.',
+
+    'f3_title' => 'Forecasts with the uncertainty attached',
+    'f3_body' => 'A projection is only useful if you know how much to trust it. Every forecast carries a confidence band that widens honestly the further out it goes.',
+    'f3_p1' => 'Trend plus weekday seasonality, rebuilt nightly from your last twelve weeks.',
+    'f3_p2' => 'Upper and lower bounds shown on every chart, never a single confident line.',
+    'f3_p3' => 'Confidence drops visibly when the underlying history is thin.',
+
+    'f4_title' => 'Alerts that fire on movement, not noise',
+    'f4_body' => 'Set a threshold or a rate of change, choose a channel, and hear about it once — not fourteen times before lunch.',
+    'f4_p1' => 'Email, in-app and SMS delivery, per rule.',
+    'f4_p2' => 'One alert per rule per day, so an inbox stays usable.',
+    'f4_p3' => 'Severity scales with how far past the threshold you actually are.',
+
+    'f5_title' => 'Reports that arrive without being asked',
+    'f5_body' => 'Build once, schedule it, and it lands in the right inboxes on the right morning in the right format.',
+    'f5_p1' => 'Daily, weekly, monthly or quarterly, in your timezone.',
+    'f5_p2' => 'PDF, CSV or Excel, sent to people who do not need a login.',
+    'f5_p3' => 'Ad-hoc exports of any underlying table, up to a million rows.',
+
+    'f6_title' => 'Access control your security team will accept',
+    'f6_body' => 'Roles, per-permission overrides, two-step verification, trusted devices and a complete audit trail of who changed what.',
+    'f6_p1' => 'Custom roles with a ranking, so admins cannot edit people above them.',
+    'f6_p2' => 'Grant or deny individual permissions on top of any role.',
+    'f6_p3' => 'Full audit log with before and after values on every change.',
+
+    'seg_direct' => 'Direct',
+    'seg_search' => 'Search',
+    'seg_partner' => 'Partner',
+    'seg_social' => 'Social',
+    'seg_email' => 'Email',
+    'alert_panel' => 'Recent alerts',
+    'alert_1_title' => 'Conversion rate below 2.1%',
+    'alert_1_body' => 'Checkout conversion fell to 1.84% over the last 24 hours.',
+    'alert_2_title' => 'Revenue above target',
+    'alert_2_body' => 'Daily revenue passed the $12,000 threshold for the fourth day running.',
+    'alert_3_title' => 'Data source reconnected',
+    'alert_3_body' => 'The Shopify connection resumed syncing after a 40-minute outage.',
+    'chart_generic' => 'Records processed',
+    'close_headline' => 'See it against your own numbers.',
+];

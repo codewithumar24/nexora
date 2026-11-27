@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'headline' => 'Data sources',
+    'subheadline' => 'What Nexora reads, and when it last read it.',
+    'connected' => 'Connected sources',
+    'source' => 'Source',
+    'connect' => 'Connect a source',
+    'connect_title' => 'Connect a data source',
+    'choose' => 'Which system?',
+    'label' => 'Call it',
+    'label_hint' => 'Useful when you connect the same tool twice.',
+    'frequency' => 'Sync every',
+    'frequency_realtime' => 'As it happens',
+    'frequency_hourly' => 'Hour',
+    'frequency_daily' => 'Day',
+    'frequency_weekly' => 'Week',
+    'last_sync' => 'Last sync',
+    'never' => 'Never',
+    'rows' => 'Rows',
+    'disconnect' => 'Disconnect',
+    'disconnect_confirm' => 'Stop syncing this source? Data already collected stays.',
+    'empty_title' => 'Nothing connected yet',
+    'empty_body' => 'Connect one system and your first numbers land within the hour.',
+];

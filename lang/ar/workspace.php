@@ -1,0 +1,37 @@
+<?php
+
+return [
+    'headline' => 'Workspace',
+    'subheadline' => 'Company details, team and billing information.',
+    'details' => 'Workspace details',
+    'name' => 'Workspace name',
+    'logo' => 'Logo',
+    'website' => 'Website',
+    'industry' => 'Industry',
+    'billing_details' => 'Billing details',
+    'billing_email' => 'Billing email',
+    'billing_address' => 'Billing address',
+    'vat_number' => 'VAT / tax number',
+    'vat_hint' => 'Shown on every invoice we issue you.',
+
+    'members' => 'Team',
+    'owner' => 'Owner',
+    'role' => 'Role',
+    'role_hint' => 'What they can see and change in this workspace.',
+    'invite' => 'Invite someone',
+    'invite_title' => 'Invite a colleague',
+    'invite_message' => 'Add a note (optional)',
+    'invite_message_placeholder' => 'Joining to help with the quarterly numbers.',
+    'send_invite' => 'Send invitation',
+    'pending_invites' => 'Pending invitations',
+    'invited_by' => 'Invited by :name',
+    'revoke' => 'Revoke',
+    'remove_confirm' => 'Remove this person from the workspace?',
+
+    'create_title' => 'إنشاء مساحة عمل',
+    'create_headline' => 'أنشئ مساحة عملك',
+    'create_body' => 'تضم مساحة العمل مصادر بياناتك ومقاييسك والفوترة. يكتفي معظم الناس بواحدة.',
+    'name_placeholder' => 'اسم شركتك',
+    'create_button' => 'إنشاء مساحة العمل',
+    'created' => ':name جاهزة. الخطوة التالية هي ربط مصدر بيانات.',
+];

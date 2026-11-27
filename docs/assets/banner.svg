@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="NEXORA: turn your business data into your next move">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F6FB"/>
+      <stop offset="1" stop-color="#E9EDF6"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A5CE6"/>
+      <stop offset="1" stop-color="#2436B5"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3346D3" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#3346D3" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#3346D3" stroke-opacity=".06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+
+  <!-- Logo mark -->
+  <g transform="translate(88 104)">
+    <rect width="152" height="152" rx="36" fill="url(#mark)"/>
+    <path d="M40 112V48l60 64V62" fill="none" stroke="#FFFFFF" stroke-width="15"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="100" cy="37" r="12" fill="#FF8A3D"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="282" y="180" font-family="'Sora','Segoe UI',Helvetica,Arial,sans-serif"
+        font-size="84" font-weight="800" letter-spacing="6" fill="#152036">NEXORA</text>
+  <text x="286" y="228" font-family="'Figtree','Segoe UI',Helvetica,Arial,sans-serif"
+        font-size="25" font-weight="500" fill="#4A5670">Turn your business data into your next move.</text>
+  <text x="286" y="270" font-family="'Figtree','Segoe UI',Helvetica,Arial,sans-serif"
+        font-size="16" font-weight="700" letter-spacing="1.5" fill="#3346D3">BUSINESS INTELLIGENCE  ·  DAILY BRIEFS  ·  FORECASTS</text>
+
+  <!-- Mini chart: history, then a forecast band -->
+  <g transform="translate(900 92)">
+    <rect width="300" height="176" rx="18" fill="#FFFFFF" stroke="#E2E7F1"/>
+    <text x="22" y="34" font-family="'Figtree','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#8490A8">REVENUE · 90 DAYS</text>
+    <text x="22" y="64" font-family="'Sora','Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#152036">$482.6k</text>
+    <rect x="160" y="44" width="68" height="26" rx="13" fill="#E3F6EF"/>
+    <text x="194" y="62" text-anchor="middle" font-family="'Figtree','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0F9D74">+12.4%</text>
+    <path d="M196 118 L276 92 L276 132 L196 140 Z" fill="#FF8A3D" fill-opacity=".14"/>
+    <path d="M22 150 L52 138 L82 144 L112 124 L142 130 L172 112 L196 116 L196 160 L22 160 Z" fill="url(#area)"/>
+    <path d="M22 150 L52 138 L82 144 L112 124 L142 130 L172 112 L196 116" fill="none" stroke="#3346D3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M196 116 L276 104" fill="none" stroke="#FF8A3D" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 7"/>
+    <circle cx="196" cy="116" r="6" fill="#FFFFFF" stroke="#3346D3" stroke-width="3"/>
+  </g>
+</svg>

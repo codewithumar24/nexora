@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="NEXORA logo">
+  <defs>
+    <linearGradient id="nx-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A5CE6"/>
+      <stop offset="1" stop-color="#2436B5"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#nx-bg)"/>
+  <!-- The "N" doubles as a trend line that climbs to the next move -->
+  <path d="M34 94V40l50 54V52" fill="none" stroke="#FFFFFF" stroke-width="13"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sunrise dot: the morning brief / the moment something changes -->
+  <circle cx="84" cy="31" r="10" fill="#FF8A3D"/>
+</svg>
